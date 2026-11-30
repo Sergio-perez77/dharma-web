@@ -48,7 +48,7 @@ export default function Home() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block rounded-full bg-[#B8CDB0] px-7 py-3 font-sans text-sm font-semibold !text-white transition hover:bg-[#2E2D55]"
+                className="inline-block rounded-full bg-[#B8CDB0] px-7 py-3 font-sans text-sm font-bold text-[#2E2D55] transition hover:bg-[#A5BE9C]"
               >
                 Reservá tu turno
               </a>
@@ -57,7 +57,7 @@ export default function Home() {
             </div>
 
             <div className="mx-auto flex w-full max-w-[420px] flex-col items-center md:max-w-none">
-                <div className="h-64 w-64 shrink-0 overflow-hidden rounded-full border-4 border-[#EBC9DD] shadow-lg">
+                <div className="h-64 w-64 shrink-0 overflow-hidden rounded-full border-[12px] border-[#EBC9DD] shadow-lg">
                   <Image
                     src="/images/imagen-marianela-y-gato.jpeg"
                     alt="Marianela junto a su gato"
@@ -147,9 +147,7 @@ export default function Home() {
                 <p className="mt-4 font-serif text-lg font-semibold text-[#4B4A7E]">
                   Marianela Vernetti
                 </p>
-                <p className="font-sans text-sm text-[#4B4A7E]">
-                  · MN 10241
-                </p>
+                
               </div>
 
               
@@ -161,14 +159,45 @@ export default function Home() {
         className="bg-[#9E9FCF] px-5 py-14 sm:px-6 sm:py-16 md:px-16 md:py-28"
       >
           <div className="mx-auto w-full max-w-6xl">
-            <div className="mb-14 max-w-3xl">
-              <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
-                Acompañamiento integral
-              </p>
+            <div className="mb-14">
+                <h2 className="mb-8 font-serif text-4xl leading-tight text-[#2E2D55] md:text-5xl">
+                  Terapias y acompañamiento
+                </h2>
 
-              <h2 className="mb-6 font-serif text-4xl leading-tight text-[#2E2D55] md:text-5xl">
-                Terapias y acompañamiento
-              </h2>
+                  <div className="grid gap-8 md:grid-cols-2">
+                    <div className="space-y-4 leading-relaxed text-[#2E2D55]">
+                      <p>
+                        Cada proceso es único, porque cada vínculo también lo es.
+                      </p>
+
+                      <p>
+                        Trabajo desde un abordaje integral, acompañando tanto al animal como a la persona. Muchas veces, lo que se manifiesta en uno también tiene algo para decirle al otro.
+                      </p>
+
+                      <p>
+                        Integro mi formación veterinaria con una mirada holística, sumando herramientas terapéuticas que trabajan sobre lo emocional y lo energético, respetando siempre los tiempos de cada proceso.
+                      </p>
+                    </div>
+
+                    <div className="rounded-3xl bg-[#FFFAF5] p-6 md:p-8">
+                      <h3 className="mb-4 font-serif text-2xl text-[#2E2D55]">
+                        Las sesiones están orientadas a
+                      </h3>
+
+                      <ul className="list-disc space-y-3 pl-5 leading-relaxed text-[#2E2D55]">
+                        <li>Comprender lo que tu compañero animal viene a mostrarte</li>
+                        <li>Acompañar procesos físicos, emocionales y energéticos</li>
+                        <li>Armonizar el vínculo y generar mayor equilibrio</li>
+                        <li>Brindar herramientas para sostener el proceso en el tiempo</li>
+                      </ul>
+                    </div>
+                  </div>
+
+              <div className="mt-8 rounded-3xl bg-[#FFFAF5] p-6 leading-relaxed text-[#2E2D55]">
+                <p>
+                  <strong>¿Cómo es una sesión?</strong> Videollamada de 1 hora aproximadamente. Hacemos una consulta y, en base a eso, se define el diagnóstico y cómo seguir.
+                </p>
+              </div>
             </div>
 
             <div className="grid items-start gap-5 sm:gap-6 md:grid-cols-3 md:gap-8 [&>article]:min-h-[280px] md:[&>article]:min-h-[320px]">
@@ -178,8 +207,7 @@ export default function Home() {
                 </h3>
 
                 <p className="mb-8 font-sans leading-relaxed text-[#4B4A7E]">
-                  Medicina veterinaria y herramientas holísticas para acompañar
-                  el bienestar físico y emocional de animales.
+                  Medicina y herramientas holísticas para cuidar el cuerpo y las emociones de tu compañero animal.
                 </p>
 
                 <Link
@@ -196,8 +224,7 @@ export default function Home() {
                 </h3>
 
                 <p className="mb-8 font-sans leading-relaxed text-[#4B4A7E]">
-                  Flores de Bach para personas, animales o para acompañar el
-                  vínculo entre ambos.
+                  Flores de Bach para equilibrar las emociones: para vos, para tu animal o para los dos.
                 </p>
 
                 <Link
@@ -214,8 +241,7 @@ export default function Home() {
                 </h3>
 
                 <p className="mb-8 font-sans leading-relaxed text-[#4B4A7E]">
-                  Trabajo energético orientado a armonizar y acompañar procesos
-                  personales.
+                  Un trabajo energético para armonizar y liberar lo que no siempre se ve, pero se siente.
                 </p>
 
                 <Link
