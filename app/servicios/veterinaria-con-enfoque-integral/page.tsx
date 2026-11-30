@@ -32,9 +32,9 @@ export default function VeterinariaIntegral() {
       <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-16 sm:px-6 md:px-16 md:py-24">
           
         <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
-        </div>
+        <div>
           <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
-            DHARMA · Acompañamiento integral
+           Acompañamiento integral
           </p>
 
           <h1 className="max-w-4xl font-serif text-4xl leading-tight text-[#2E2D55] sm:text-5xl md:text-6xl">
@@ -51,7 +51,7 @@ export default function VeterinariaIntegral() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-block rounded-full bg-[#4B4A7E] px-8 py-4 font-sans font-bold !text-white transition hover:bg-[#2E2D55]"
+            className="mt-7 inline-block rounded-full bg-[#B8CDB0] px-7 py-3 font-sans text-sm font-semibold !text-white transition hover:bg-[#2E2D55]"
           >
             Consultar por WhatsApp
           </a>

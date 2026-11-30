@@ -28,7 +28,7 @@ Realmente, no podemos pensar en mejor acompañante integral para nuestra familia
   {
     id: 4,
     name: "Amira",
-    detail: "La Plata",
+    detail: "",
     text: `Mi nombre es Amira, vivo en la ciudad de La Plata.
 Llegué a Marianella a través de la recomendación de una amiga, ya que estaba interesada en un acompañamiento en Flores de Bach para mi gatita porque la notaba demasiado "alterada" y quería una respuesta amorosa para ambas.
 

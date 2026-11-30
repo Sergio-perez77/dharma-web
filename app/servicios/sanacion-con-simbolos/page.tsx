@@ -1,15 +1,23 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const WHATSAPP_URL = "https://wa.me/5491156902502";
 
 export default function SanacionConSimbolos() {
   return (
     <main className="min-h-screen bg-[#FFFAF5]">
-      <header className="flex items-center justify-between bg-[#FFFAF5] px-5 py-4 sm:px-6 md:px-16">
+      <header className="flex items-center justify-between bg-[#FFFAF5] px-5 py-2 sm:px-6 md:px-16">
         <Link
           href="/"
-          className="font-serif text-xl font-semibold tracking-wide text-[#4B4A7E]"
+          className="flex h-14 items-center gap-3 overflow-visible font-serif text-xl font-semibold tracking-wide text-[#4B4A7E]"
         >
+          <Image
+            src="/images/InShot-dharma.png"
+            alt="Logo DHARMA"
+            width={170}
+            height={90}
+            className="h-[105px] w-auto object-contain"
+          />
           DHARMA TERAPIAS HOLÍSTICAS
         </Link>
 
@@ -21,96 +29,119 @@ export default function SanacionConSimbolos() {
         </Link>
       </header>
 
-      <section className="bg-[#9E9FCF] px-5 py-16 sm:px-6 md:px-16 md:py-24">
-        <div className="mx-auto max-w-5xl">
+      <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-16 sm:px-6 md:px-16 md:py-24">
+          
+        <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+        <div>
           <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
-            DHARMA · Acompañamiento integral
+            Acompañamiento integral
           </p>
 
           <h1 className="max-w-4xl font-serif text-4xl leading-tight text-[#2E2D55] sm:text-5xl md:text-6xl">
-            Sanación con símbolos
+            Sanacion con Símbolos
           </h1>
 
           <p className="mt-6 max-w-3xl font-sans text-lg leading-relaxed text-[#2E2D55]">
-            Un espacio de acompañamiento energético orientado a armonizar y
-            acompañar procesos personales.
+            La sanación con símbolos trabaja <strong>a nivel energético</strong>, ayudando a <strong>armonizar, desbloquear y ordenar</strong> aquello que no siempre es visible, pero que influye profundamente en nuestro bienestar.
           </p>
 
           <a
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-block rounded-full bg-[#4B4A7E] px-8 py-4 font-sans font-bold !text-white transition hover:bg-[#2E2D55]"
+            className="mt-7 inline-block rounded-full bg-[#B8CDB0] px-7 py-3 font-sans text-sm font-semibold !text-white transition hover:bg-[#2E2D55]"
           >
             Consultar por WhatsApp
           </a>
         </div>
+
+          <div className="hidden block" />
+
+        </div>
       </section>
 
-      <section className="px-5 py-16 sm:px-6 md:px-16 md:py-24">
+      <section className="relative overflow-hidden px-5 py-16 sm:px-6 md:px-16 md:py-24">
+          <Image
+            src="/images/rama-decorativa.png"
+            alt=""
+            width={300}
+            height={225}
+            className="pointer-events-none absolute bottom-4 right-6 hidden w-48 object-contain md:block lg:w-64"
+          />
         <div className="mx-auto max-w-5xl">
           <h2 className="mb-6 font-serif text-3xl text-[#4B4A7E] md:text-4xl">
-            Un espacio para armonizar
+            Armonización y equilibrio energético                            
           </h2>
 
           <div className="max-w-4xl space-y-5 font-sans text-base leading-relaxed text-[#4B4A7E]">
-            <p>
-              La sanación con símbolos propone un trabajo energético que busca
-              acompañar procesos personales desde una mirada integral.
-            </p>
+            <div className="rounded-3xl bg-[#EBC9DD] p-6">
+              <div className="rounded-3xl bg-[#EBC9DD]/40 p-6">
+                <div className="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-10">
+                  <p className="font-serif text-2xl">
+                    Permite:
+                  </p>
 
-            <p>
-              Cada encuentro se plantea como un espacio de conexión y
-              acompañamiento, respetando el momento y las necesidades
-              particulares de cada persona.
-            </p>
+                  <ul className="list-disc space-y-2 pl-6">
+                    <li><strong>Liberar</strong> bloqueos.</li>
+                    <li><strong>Armonizar</strong> la energía.</li>
+                    <li><strong>Acompañar</strong> procesos de sanación.</li>
+                    <li><strong>Generar</strong> mayor equilibrio interno.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            
           </div>
         </div>
       </section>
 
-      <section className="bg-[#EBC9DD]/40 px-5 py-16 sm:px-6 md:px-16">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 font-serif text-3xl text-[#4B4A7E] md:text-4xl">
-            Modalidad de atención
-          </h2>
+      <section className="bg-[#FFFAF5] px-5 py-12 sm:px-6 md:px-16">
+          <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
 
-          <p className="max-w-3xl font-sans leading-relaxed text-[#4B4A7E]">
-            Para conocer la modalidad, duración y detalles de esta propuesta,
-            podés comunicarte directamente con Marianela.
-          </p>
-        </div>
+            <article className="flex flex-col justify-center rounded-3xl bg-[#EBC9DD]/40 p-8">
+              <h2 className="mb-5 font-serif text-3xl text-[#4B4A7E]">
+                Modalidad de atención
+              </h2>
+
+              <p className="font-sans leading-relaxed text-[#4B4A7E]">
+                Online
+              </p>
+            </article>
+
+            <article className="flex flex-col items-center justify-center rounded-3xl bg-[#EBC9DD]/40 p-8 text-center">
+              <h2 className="font-serif text-3xl text-[#2E2D55]">
+                ¿Querés realizar una consulta?
+              </h2>
+
+              <p className="mt-4 font-sans leading-relaxed text-[#2E2D55]">
+                Escribime para conocer más sobre esta propuesta y
+                coordinar un turno.
+              </p>
+
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-7 inline-block rounded-full bg-[#B8CDB0] px-7 py-3 font-sans text-sm font-semibold !text-white transition hover:bg-[#2E2D55]"
+              >
+                Reservar turno
+              </a>
+            </article>
+
+          </div>
       </section>
 
-      <section className="bg-[#9E9FCF] px-5 py-16 text-center sm:px-6 md:px-16">
-        <h2 className="font-serif text-3xl text-[#2E2D55] md:text-4xl">
-          ¿Querés realizar una consulta?
-        </h2>
-
-        <p className="mx-auto mt-4 max-w-2xl font-sans leading-relaxed text-[#2E2D55]">
-          Escribile a Marianela para conocer más sobre esta propuesta y
-          coordinar un encuentro.
-        </p>
-
-        <a
-          href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-7 inline-block rounded-full bg-[#4B4A7E] px-8 py-4 font-sans font-bold !text-white transition hover:bg-[#2E2D55]"
-        >
-          Reservar turno
-        </a>
-      </section>
-
-      <footer className="bg-[#4B4A7E] px-5 py-6 text-center">
+      <footer className="flex flex-col items-center justify-center gap-2 bg-[#4B4A7E] px-5 py-2 text-center md:flex-row md:gap-6">
         <p className="font-serif text-lg font-semibold tracking-widest text-[#FFFAF5]">
           DHARMA
         </p>
-        <p className="mt-1 font-sans text-xs text-[#EBC9DD]">
+        <p className="font-sans text-xs text-[#EBC9DD]">
           Veterinaria y terapias holísticas
         </p>
         <Link
           href="/"
-          className="mt-4 inline-block font-sans text-sm text-[#FFFAF5] underline underline-offset-4"
+          className="mt-0 inline-block font-sans text-sm text-[#FFFAF5] underline underline-offset-4"
         >
           Volver al inicio
         </Link>

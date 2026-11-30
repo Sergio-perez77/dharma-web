@@ -253,6 +253,18 @@ export default function Home() {
               </article>
             </div>
           </div>
+
+          <div className="mx-auto mt-12 max-w-3xl space-y-4 text-center font-sans text-xl leading-relaxed text-[#4B4A7E] md:text-2xl">
+            <p>
+              Cada proceso es único... y se acompaña desde
+              <strong> el respeto, la conciencia y la escucha.</strong>
+            </p>
+
+            <p>
+              Si sentís el llamado,
+              <strong> te invito a comenzar este camino.</strong>
+            </p>
+          </div>
         </section>
 
         {/* TESTIMONIOS */}
