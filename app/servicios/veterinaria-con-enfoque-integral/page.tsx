@@ -152,11 +152,9 @@ export default function VeterinariaIntegral() {
 
       <footer className="flex flex-col items-center justify-center gap-2 bg-[#4B4A7E] px-5 py-2 text-center md:flex-row md:gap-6">
         <p className="font-serif text-lg font-semibold tracking-widest text-[#FFFAF5]">
-          DHARMA
+          DHARMA TERAPIAS HOLISTICAS
         </p>
-        <p className="font-sans text-xs text-[#EBC9DD]">
-          Veterinaria y terapias holísticas
-        </p>
+        
         <Link
           href="/"
           className="mt-0 inline-block font-sans text-sm text-[#FFFAF5] underline underline-offset-4"
