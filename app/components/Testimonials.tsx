@@ -76,7 +76,7 @@ function TestimonialCard({
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <article className="flex h-full w-[85%] max-w-[460px] shrink-0 snap-start flex-col rounded-3xl border border-[#EBC9DD] bg-white p-6 sm:w-[70%] sm:p-8 md:w-[calc(50%-12px)]">
+    <article className="flex h-full w-[90%] max-w-[460px] shrink-0 snap-start flex-col rounded-3xl border border-[#EBC9DD] bg-white p-6 sm:w-[75%] sm:p-8 lg:w-[calc(50%-12px)]">
       <div className="flex items-start gap-4">
         {image && (
           <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#EBC9DD]">

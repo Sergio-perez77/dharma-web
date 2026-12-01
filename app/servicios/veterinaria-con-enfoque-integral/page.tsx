@@ -6,7 +6,7 @@ const WHATSAPP_URL = "https://wa.me/5491156902502";
 export default function VeterinariaIntegral() {
   return (
     <main className="min-h-screen bg-[#FFFAF5]">
-      <header className="flex items-center justify-between bg-[#FFFAF5] px-5 py-2 sm:px-6 md:px-16">
+      <header className="flex flex-wrap items-center justify-between gap-3 bg-[#FFFAF5] px-4 py-3 sm:px-6 lg:px-16 lg:py-2">
         <Link
           href="/"
           className="flex h-14 items-center gap-3 overflow-visible font-serif text-xl font-semibold tracking-wide text-[#4B4A7E]"

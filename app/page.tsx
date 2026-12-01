@@ -1,34 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import Testimonials from "./components/Testimonials";
+import Navbar from "./components/Navbar";
 
 const WHATSAPP_URL = "https://wa.me/5491156902502";
 
 export default function Home() {
   return (
     <main>
-      <header className="flex flex-col items-center gap-0 bg-[#FFFAF5] px-5 py-2 sm:px-6 md:flex-row md:justify-between md:gap-2 md:px-16">
-        <a href="#inicio" className="flex h-14 items-center gap-3 overflow-visible">
-          <Image
-            src="/images/InShot-dharma.png"
-            alt="Logo DHARMA"
-            width={170}
-            height={90}
-            priority
-            className="h-[105px] w-auto object-contain"
-          />
-          <span className="font-serif text-lg font-semibold leading-tight tracking-wide text-[#4B4A7E] sm:text-xl md:text-2xl">
-            DHARMA TERAPIAS HOLÍSTICAS
-          </span>
-        </a>
-
-        <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-center font-sans text-xs font-semibold text-[#4B4A7E] sm:text-sm md:justify-end">
-          <a href="#quien-soy">Quién soy</a>
-          <a href="#servicios">Servicios</a>
-          <a href="#testimonios">Testimonios</a>
-          <a href="#contacto">Contacto y turnos</a>
-        </nav>
-      </header>
+      <Navbar />
 
       <section
         id="inicio"
@@ -57,7 +37,7 @@ export default function Home() {
             </div>
 
             <div className="mx-auto flex w-full max-w-[420px] flex-col items-center md:max-w-none">
-                <div className="h-64 w-64 shrink-0 overflow-hidden rounded-full border-[12px] border-[#EBC9DD] shadow-lg">
+                <div className="h-48 w-48 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 lg:h-64 lg:w-64 lg:border-[12px]">
                   <Image
                     src="/images/imagen-marianela-y-gato.jpeg"
                     alt="Marianela junto a su gato"
@@ -200,7 +180,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid items-start gap-5 sm:gap-6 md:grid-cols-3 md:gap-8 [&>article]:min-h-[280px] md:[&>article]:min-h-[320px]">
+            <div className="flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>article]:w-[85%] [&>article]:shrink-0 [&>article]:snap-start [&>article]:min-h-[280px] sm:[&>article]:w-[65%] lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:[&>article]:w-auto lg:[&>article]:min-h-[320px]">
               <article className="flex flex-col rounded-3xl border border-[#EBC9DD] bg-[#FFFAF5] p-6 sm:p-8">
                 <h3 className="mb-5 font-serif text-2xl text-[#4B4A7E]">
                   Veterinaria con enfoque integral
@@ -293,10 +273,10 @@ export default function Home() {
                   href="https://wa.me/5491156902502"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: "#FFFFFF", backgroundColor: "#4B4A7E" }}
+                  style={{ color: "#2E2D55", backgroundColor: "#B8CDB0" }}
                   className="inline-flex items-center justify-center rounded-full px-8 py-4 font-sans text-base font-bold shadow-sm transition-colors hover:bg-[#2E2D55]"
                 >
-                  <span style={{ color: "#FFFFFF", opacity: 1 }}>
+                  <span style={{ color: "#2E2D55", opacity: 1 }}>
                     Escribime por WhatsApp
                   </span>
                 </a>
@@ -349,26 +329,15 @@ export default function Home() {
 
           
           {/* FOOTER */}
-          <footer className="bg-[#4B4A7E] px-5 py-3 sm:px-6">
+          <footer className="bg-[#4B4A7E] px-5 py-5 sm:px-6">
             <div className="mx-auto flex w-full max-w-6xl flex-col items-center text-center">
-              <h2 className="font-serif text-xl font-semibold tracking-widest text-[#FFFAF5]">
-                DHARMA
-              </h2>
-              <p className="mt-1 font-sans text-xs text-[#EBC9DD]">
-                Veterinaria y terapias holísticas
-              </p>
-              <p className="mt-2 max-w-xl font-serif text-sm italic leading-relaxed text-[#FFFAF5]">
-                Sanar lo más sutil del ser para volver al equilibrio.
-              </p>
-              <div className="my-2 h-px w-10 bg-[#9E9FCF]" />
-              <p className="font-serif text-sm text-[#FFFAF5]">
+
+              <p className="font-serif text-base !text-[#FFFAF5]">
                 Marianela Vernetti
               </p>
-              <p className="mt-0.5 font-sans text-xs text-[#EBC9DD]">
-                MN 10241
-              </p>
-              <p className="mt-3 font-sans text-[10px] text-[#EBC9DD]">
-                © 2026 DHARMA. Todos los derechos reservados.
+
+              <p className="mt-4 font-sans text-xs !text-[#EBC9DD]">
+                © 2026 DHARMA TERAPIAS HOLISTICAS. Todos los derechos reservados.
               </p>
             </div>
           </footer>

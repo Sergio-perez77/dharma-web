@@ -101,7 +101,7 @@ export default function TestimonialForm({
           type="file"
           name="image"
           accept="image/jpeg,image/png,image/webp"
-          className="w-full text-sm"
+          className="w-full text-sm file:mr-4 file:cursor-pointer file:rounded-full file:border-0 file:bg-[#B8CDB0] file:px-5 file:py-3 file:font-sans file:font-bold file:text-[#2E2D55] hover:file:bg-[#A5BE9C]"
         />
 
         <span className="mt-2 block text-xs">

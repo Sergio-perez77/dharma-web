@@ -10,6 +10,7 @@
 
   --background: var(--crema);
   --foreground: var(--violeta-profundo);
+  color-scheme: only light;
 }
 
 @theme inline {
