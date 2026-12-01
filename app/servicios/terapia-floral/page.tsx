@@ -29,15 +29,15 @@ export default function TerapiaFloral() {
         </Link>
       </header>
 
-      <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-16 sm:px-6 md:px-16 md:py-24">
+      <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-24">
           
-        <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2">
         <div>
           <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
             Acompañamiento integral
           </p>
 
-          <h1 className="max-w-4xl font-serif text-4xl leading-tight text-[#2E2D55] sm:text-5xl md:text-6xl">
+          <h1 className="max-w-4xl font-serif text-3xl leading-tight text-[#2E2D55] sm:text-4xl md:text-5xl lg:text-6xl">
             Terapia floral para humanos y animales
           </h1>
 
@@ -56,7 +56,7 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
           </a>
         </div>
 
-          <div className="relative mx-auto aspect-square w-full max-w-[350px]">
+          <div className="relative mx-auto aspect-square w-full max-w-[240px] sm:max-w-[280px] md:max-w-[320px] lg:max-w-[350px]">
 
             {Array.from({ length: 8 }, (_, i) => (
             <div
@@ -82,13 +82,13 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
         </div>
       </section>
 
-      <section className="relative overflow-hidden px-5 py-16 sm:px-6 md:px-16 md:py-24">
+      <section className="relative overflow-hidden px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-24">
           <Image
             src="/images/rama-decorativa.png"
             alt=""
             width={300}
             height={225}
-            className="pointer-events-none absolute bottom-4 right-6 hidden w-48 object-contain md:block lg:w-64"
+            className="pointer-events-none absolute bottom-4 right-6 hidden w-64 object-contain lg:block"
           />
         <div className="mx-auto max-w-5xl">
           <h2 className="mb-6 font-serif text-3xl text-[#4B4A7E] md:text-4xl">
@@ -96,7 +96,7 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
           </h2>
 
           <div className="max-w-4xl space-y-5 font-sans text-base leading-relaxed text-[#4B4A7E]">
-            <div className="rounded-3xl bg-[#EBC9DD] p-6">
+            <div className="rounded-3xl bg-[#EBC9DD] p-4 sm:p-6">
               <div className="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-10">
                 <p className="font-serif text-2xl">
                   Las sesiones pueden ser:
@@ -131,10 +131,10 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
         </div>
       </section>
 
-      <section className="bg-[#FFFAF5] px-5 py-12 sm:px-6 md:px-16">
-          <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+      <section className="bg-[#FFFAF5] px-5 py-8 sm:px-8 sm:py-10 md:px-10 lg:px-16 lg:py-12">
+          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-2">
 
-            <article className="flex flex-col justify-center rounded-3xl bg-[#EBC9DD]/40 p-8">
+            <article className="flex flex-col justify-center rounded-3xl bg-[#EBC9DD]/40 p-5 sm:p-6 lg:p-8">
               <h2 className="mb-5 font-serif text-3xl text-[#4B4A7E]">
                 Modalidad de atención
               </h2>
@@ -144,7 +144,7 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
               </p>
             </article>
 
-            <article className="flex flex-col items-center justify-center rounded-3xl bg-[#EBC9DD]/40 p-8 text-center">
+            <article className="flex flex-col items-center justify-center rounded-3xl bg-[#EBC9DD]/40 p-5 sm:p-6 lg:p-8 text-center">
               <h2 className="font-serif text-3xl text-[#2E2D55]">
                 ¿Querés realizar una consulta?
               </h2>

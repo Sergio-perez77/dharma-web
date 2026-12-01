@@ -6,17 +6,17 @@ const WHATSAPP_URL = "https://wa.me/5491156902502";
 export default function SanacionConSimbolos() {
   return (
     <main className="min-h-screen bg-[#FFFAF5]">
-      <header className="flex items-center justify-between bg-[#FFFAF5] px-5 py-2 sm:px-6 md:px-16">
+      <header className="flex items-center justify-between bg-[#FFFAF5] px-4 py-3 max-lg:flex-wrap max-lg:gap-3 sm:px-6 lg:px-16 lg:py-2">
         <Link
           href="/"
-          className="flex h-14 items-center gap-3 overflow-visible font-serif text-xl font-semibold tracking-wide text-[#4B4A7E]"
+          className="flex items-center gap-2 overflow-visible font-serif text-sm font-semibold tracking-wide text-[#4B4A7E] max-lg:min-w-0 sm:text-lg lg:h-14 lg:gap-3 lg:text-xl"
         >
           <Image
             src="/images/InShot-dharma.png"
             alt="Logo DHARMA"
             width={170}
             height={90}
-            className="h-[105px] w-auto object-contain"
+            className="h-12 w-auto object-contain max-lg:shrink-0 sm:h-16 lg:h-[105px]"
           />
           DHARMA TERAPIAS HOLÍSTICAS
         </Link>
@@ -29,15 +29,15 @@ export default function SanacionConSimbolos() {
         </Link>
       </header>
 
-      <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-16 sm:px-6 md:px-16 md:py-24">
+      <section className="relative overflow-hidden bg-[#9E9FCF] px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-24">
           
-        <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2">
         <div>
           <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
             Acompañamiento integral
           </p>
 
-          <h1 className="max-w-4xl font-serif text-4xl leading-tight text-[#2E2D55] sm:text-5xl md:text-6xl">
+          <h1 className="max-w-4xl font-serif text-3xl leading-tight text-[#2E2D55] sm:text-4xl md:text-5xl lg:text-6xl">
             Sanacion con Símbolos
           </h1>
 
@@ -60,13 +60,13 @@ export default function SanacionConSimbolos() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden px-5 py-16 sm:px-6 md:px-16 md:py-24">
+      <section className="relative overflow-hidden px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-24">
           <Image
             src="/images/rama-decorativa.png"
             alt=""
             width={300}
             height={225}
-            className="pointer-events-none absolute bottom-4 right-6 hidden w-48 object-contain md:block lg:w-64"
+            className="pointer-events-none absolute bottom-4 right-6 hidden w-64 object-contain lg:block"
           />
         <div className="mx-auto max-w-5xl">
           <h2 className="mb-6 font-serif text-3xl text-[#4B4A7E] md:text-4xl">
@@ -74,8 +74,8 @@ export default function SanacionConSimbolos() {
           </h2>
 
           <div className="max-w-4xl space-y-5 font-sans text-base leading-relaxed text-[#4B4A7E]">
-            <div className="rounded-3xl bg-[#EBC9DD] p-6">
-              <div className="rounded-3xl bg-[#EBC9DD]/40 p-6">
+            <div className="rounded-3xl bg-[#EBC9DD] p-4 sm:p-6">
+              <div className="rounded-3xl bg-[#EBC9DD]/40 p-4 sm:p-6">
                 <div className="flex flex-col items-center justify-center gap-6 md:flex-row md:gap-10">
                   <p className="font-serif text-2xl">
                     Permite:
@@ -96,10 +96,10 @@ export default function SanacionConSimbolos() {
         </div>
       </section>
 
-      <section className="bg-[#FFFAF5] px-5 py-12 sm:px-6 md:px-16">
-          <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+      <section className="bg-[#FFFAF5] px-5 py-8 sm:px-8 sm:py-10 md:px-10 lg:px-16 lg:py-12">
+          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-2">
 
-            <article className="flex flex-col justify-center rounded-3xl bg-[#EBC9DD]/40 p-8">
+            <article className="flex flex-col justify-center rounded-3xl bg-[#EBC9DD]/40 p-5 sm:p-6 lg:p-8">
               <h2 className="mb-5 font-serif text-3xl text-[#4B4A7E]">
                 Modalidad de atención
               </h2>
@@ -109,7 +109,7 @@ export default function SanacionConSimbolos() {
               </p>
             </article>
 
-            <article className="flex flex-col items-center justify-center rounded-3xl bg-[#EBC9DD]/40 p-8 text-center">
+            <article className="flex flex-col items-center justify-center rounded-3xl bg-[#EBC9DD]/40 p-5 sm:p-6 lg:p-8 text-center">
               <h2 className="font-serif text-3xl text-[#2E2D55]">
                 ¿Querés realizar una consulta?
               </h2>
