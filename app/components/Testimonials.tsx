@@ -76,10 +76,10 @@ function TestimonialCard({
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <article className="flex h-full w-[90%] max-w-[460px] shrink-0 snap-start flex-col rounded-3xl border border-[#EBC9DD] bg-white p-6 sm:w-[75%] sm:p-8 lg:w-[calc(50%-12px)]">
-      <div className="flex items-start gap-4">
+    <article className="flex h-full w-[90%] max-w-[460px] shrink-0 snap-start flex-col rounded-3xl border border-[#EBC9DD] bg-white p-5 sm:w-[65%] sm:p-6 md:w-[60%] lg:w-[calc(50%-12px)] lg:p-8">
+      <div className="flex flex-col items-start gap-4 sm:flex-row">
         {image && (
-          <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#EBC9DD]">
+          <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-[#EBC9DD] sm:h-20 sm:w-20">
             <Image
               src={image}
               alt={name}
@@ -186,7 +186,7 @@ useEffect(() => {
   return (
     <section
       id="testimonios"
-      className="bg-[#FFFAF5] px-5 py-14 sm:px-6 sm:py-16 md:px-16 md:py-28"
+      className="bg-[#FFFAF5] px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-28"
     >
       <div className="mx-auto w-full max-w-6xl">
         <div className="mb-10 max-w-3xl sm:mb-14">

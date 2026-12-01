@@ -12,14 +12,14 @@ export default function Home() {
 
       <section
         id="inicio"
-        className="flex min-h-[calc(100svh-47px)] items-center bg-[#9E9FCF] px-5 py-5 sm:px-6 sm:py-6 md:min-h-[calc(100svh-47px)] md:px-16 md:py-6">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-start gap-6 md:grid-cols-[1.1fr_0.9fr] md:gap-10">
-            <div className="max-w-3xl">
+        className="flex items-center bg-[#9E9FCF] px-5 py-8 sm:px-8 sm:py-10 md:px-10 lg:min-h-[calc(100svh-47px)] lg:px-16 lg:py-6">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-start gap-8 sm:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
+            <div className="mx-auto max-w-3xl text-center lg:mx-0 lg:text-left">
               <h1 className="mb-4 font-serif text-3xl leading-tight text-[#2E2D55] sm:text-4xl md:text-5xl lg:text-6xl">
                 Bienestar integral para vos y tu compañero animal
               </h1>
 
-              <p className="mb-6 max-w-2xl font-sans text-sm leading-relaxed text-[#2E2D55] sm:text-base md:text-lg">
+              <p className="mx-auto mb-6 max-w-2xl font-sans text-sm leading-relaxed text-[#2E2D55] sm:text-base md:text-lg lg:mx-0">
                 Flores de Bach · Sanación con símbolos · Veterinaria con enfoque
                 integral. Para animales y personas.
               </p>
@@ -37,7 +37,7 @@ export default function Home() {
             </div>
 
             <div className="mx-auto flex w-full max-w-[420px] flex-col items-center md:max-w-none">
-                <div className="h-48 w-48 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 lg:h-64 lg:w-64 lg:border-[12px]">
+                <div className="h-44 w-44 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 md:h-60 md:w-60 lg:h-64 lg:w-64 lg:border-[12px]">
                   <Image
                     src="/images/imagen-marianela-y-gato.jpeg"
                     alt="Marianela junto a su gato"
@@ -136,7 +136,7 @@ export default function Home() {
 
         <section
         id="servicios"
-        className="bg-[#9E9FCF] px-5 py-14 sm:px-6 sm:py-16 md:px-16 md:py-28"
+        className="bg-[#9E9FCF] px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-28"
       >
           <div className="mx-auto w-full max-w-6xl">
             <div className="mb-14">
@@ -144,7 +144,7 @@ export default function Home() {
                   Terapias y acompañamiento
                 </h2>
 
-                  <div className="grid gap-8 md:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
                     <div className="space-y-4 leading-relaxed text-[#2E2D55]">
                       <p>
                         Cada proceso es único, porque cada vínculo también lo es.
@@ -180,7 +180,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>article]:w-[85%] [&>article]:shrink-0 [&>article]:snap-start [&>article]:min-h-[280px] sm:[&>article]:w-[65%] lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:[&>article]:w-auto lg:[&>article]:min-h-[320px]">
+            <div className="flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>article]:w-[85%] [&>article]:shrink-0 [&>article]:snap-start [&>article]:min-h-[280px] sm:[&>article]:w-[calc((100%-1.25rem)/2)]lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:[&>article]:w-auto lg:[&>article]:min-h-[320px]">
               <article className="flex flex-col rounded-3xl border border-[#EBC9DD] bg-[#FFFAF5] p-6 sm:p-8">
                 <h3 className="mb-5 font-serif text-2xl text-[#4B4A7E]">
                   Veterinaria con enfoque integral
@@ -234,7 +234,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mx-auto mt-12 max-w-3xl space-y-4 text-center font-sans text-xl leading-relaxed text-[#4B4A7E] md:text-2xl">
+          <div className="mx-auto mt-8 max-w-3xl space-y-4 text-center font-sans text-base leading-relaxed text-[#4B4A7E] sm:mt-10 sm:text-lg md:text-xl lg:mt-12 lg:text-2xl">
             <p>
               Cada proceso es único... y se acompaña desde
               <strong> el respeto, la conciencia y la escucha.</strong>
@@ -253,9 +253,9 @@ export default function Home() {
         {/* CONTACTO */}
           <section
             id="contacto"
-            className="bg-[#9E9FCF] px-5 py-16 sm:px-6 sm:py-20 md:px-16 md:py-28"
+            className="bg-[#9E9FCF] px-5 py-10 sm:px-8 sm:py-12 md:px-10 md:py-16 lg:px-16 lg:py-28"
           >
-            <div className="mx-auto grid w-full max-w-6xl gap-12 md:grid-cols-2 md:items-center">
+            <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-2 lg:items-center lg:gap-12">
               <div>
                 <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
                   Contacto y turnos
@@ -282,7 +282,7 @@ export default function Home() {
                 </a>
               </div>
 
-              <div className="rounded-3xl border border-white/60 bg-[#FFFAF5] p-7 sm:p-9">
+              <div className="rounded-3xl border border-white/60 bg-[#FFFAF5] p-5 sm:p-7 lg:p-9">
                 <div className="mb-7">
                   <h3 className="mb-3 font-serif text-2xl text-[#4B4A7E]">
                     Modalidad de atención
@@ -314,7 +314,7 @@ export default function Home() {
                     href="https://www.instagram.com/dharma.terapias.holisticas/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-sans font-bold text-[#4B4A7E] underline underline-offset-4"
+                    className="break-all font-sans text-sm font-bold text-[#4B4A7E] underline underline-offset-4 sm:text-base lg:break-normal"
                   >
                     Instagram · @dharma.terapias.holisticas
                   </a>
@@ -329,14 +329,14 @@ export default function Home() {
 
           
           {/* FOOTER */}
-          <footer className="bg-[#4B4A7E] px-5 py-5 sm:px-6">
+          <footer className="bg-[#4B4A7E] px-4 py-4 sm:px-6 sm:py-5">
             <div className="mx-auto flex w-full max-w-6xl flex-col items-center text-center">
 
               <p className="font-serif text-base !text-[#FFFAF5]">
                 Marianela Vernetti
               </p>
 
-              <p className="mt-4 font-sans text-xs !text-[#EBC9DD]">
+              <p className="mt-3 font-sans text-[10px] leading-relaxed !text-[#EBC9DD] sm:mt-4 sm:text-xs">
                 © 2026 DHARMA TERAPIAS HOLISTICAS. Todos los derechos reservados.
               </p>
             </div>

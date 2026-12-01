@@ -57,7 +57,7 @@ export default function TestimonialForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="mx-auto mt-10 max-w-2xl space-y-5 rounded-3xl bg-[#EBC9DD]/40 p-6 font-sans text-[#4B4A7E] md:p-8"
+      className="mx-auto mt-8 w-full max-w-2xl space-y-5 rounded-3xl bg-[#EBC9DD]/40 p-4 font-sans text-[#4B4A7E] sm:p-6 md:p-8 lg:mt-10"
     >
       <h3 className="font-serif text-3xl">
         Compartí tu experiencia
@@ -117,6 +117,10 @@ export default function TestimonialForm({
       <Turnstile
         ref={turnstileRef}
         siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY!}
+        options={{
+          size: "flexible",
+          theme: "light",
+        }}
         onSuccess={setToken}
         onExpire={() => setToken("")}
         onError={() => setToken("")}

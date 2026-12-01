@@ -27,7 +27,7 @@ export default function Navbar() {
             width={170}
             height={90}
             priority
-            className="h-16 w-auto shrink-0 object-contain sm:h-20 lg:h-[105px]"
+            className="h-12 w-auto shrink-0 object-contain sm:h-16 lg:h-[105px]"
           />
 
           <span className="font-serif text-sm font-semibold leading-tight tracking-wide text-[#4B4A7E] sm:text-xl lg:text-2xl">
