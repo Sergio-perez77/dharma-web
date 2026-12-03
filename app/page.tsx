@@ -21,7 +21,7 @@ export default function Home() {
 
               <p className="mx-auto mb-6 max-w-2xl font-sans text-sm leading-relaxed text-[#2E2D55] sm:text-base md:text-lg lg:mx-0">
                 Flores de Bach · Sanación con símbolos · Veterinaria con enfoque
-                integral. Para animales y personas.
+                integral. Para humanos y animales.
               </p>
 
               <a
@@ -151,11 +151,11 @@ export default function Home() {
                       </p>
 
                       <p>
-                        Trabajo desde un abordaje integral, acompañando tanto al animal como a la persona. Muchas veces, lo que se manifiesta en uno también tiene algo para decirle al otro.
+                        Acompaño tanto al animal como a la persona, entendiendo que ambos formamos parte de una misma conexión. <strong>Somos espejo:</strong> en nuestro vinculo, ambos nos reflejamos y vivimos aprendizajes mutuos.
                       </p>
 
                       <p>
-                        Integro mi formación veterinaria con una mirada holística, sumando herramientas terapéuticas que trabajan sobre lo emocional y lo energético, respetando siempre los tiempos de cada proceso.
+                        Integro mi formación veterinaria con una <strong>mirada holística</strong>, sumando herramientas terapéuticas que trabajan sobre lo <strong>mocional</strong>e y lo <strong>energético</strong>, acompañando de manera respetuosa los tiempos de cada uno.
                       </p>
                     </div>
 
@@ -236,7 +236,7 @@ export default function Home() {
 
           <div className="mx-auto mt-8 max-w-3xl space-y-4 text-center font-sans text-base leading-relaxed text-[#4B4A7E] sm:mt-10 sm:text-lg md:text-xl lg:mt-12 lg:text-2xl">
             <p>
-              Cada proceso es único... y se acompaña desde
+              Te acompaño desde
               <strong> el respeto, la conciencia y la escucha.</strong>
             </p>
 
@@ -319,9 +319,7 @@ export default function Home() {
                     Instagram · @dharma.terapias.holisticas
                   </a>
 
-                  <p className="mt-5 font-sans text-sm text-[#4B4A7E]">
-                    Marianela Vernetti · MN 10241
-                  </p>
+                  
                 </div>
               </div>
             </div>

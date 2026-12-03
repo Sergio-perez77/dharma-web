@@ -33,9 +33,6 @@ export default function VeterinariaIntegral() {
           
         <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2">
         <div>
-          <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
-           Acompañamiento integral
-          </p>
 
           <h1 className="max-w-4xl font-serif text-3xl leading-tight text-[#2E2D55] sm:text-4xl md:text-5xl lg:text-6xl">
             Veterinaria con enfoque integral
@@ -97,16 +94,16 @@ export default function VeterinariaIntegral() {
           />
         <div className="mx-auto max-w-5xl">
           <h2 className="mb-6 font-serif text-3xl text-[#4B4A7E] md:text-4xl">
-            Una forma integral de acompañar la salud
+            Una forma diferente de cuidar tu salud. 
           </h2>
 
           <div className="max-w-4xl space-y-5 font-sans text-base leading-relaxed text-[#4B4A7E]">
             <p>
-              Acompaño la salud de los animales <strong>uniendo la medicina con terapias alternativas (flores de Bach, fitoterapia, organoterapia)</strong>, contemplando no solo lo físico, sino también <strong>lo emocional.</strong>
+              La propuesta combina <strong> la medicina veterinaria con terapias alternativas (flores de Bach, fitoterapia, organoterapia)</strong>, contemplando no solo lo físico, sino también <strong>los emocionales de cada animal.</strong>
             </p>
 
             <p>
-              En la consulta evaluamos las necesidades de cada paciente: cómo necesita ser tratado y acompañado. A partir de eso, <strong>seleccionamos las terapias más adecuadas para su proceso.</strong>
+              En la consulta evaluamos las necesidades de cada paciente: cómo necesita ser tratado y acompañado. A partir de eso, <strong>seleccionamos las terapias más adecuadas cada proceso.</strong>
             </p>
           </div>
         </div>
@@ -133,7 +130,7 @@ export default function VeterinariaIntegral() {
               </h2>
 
               <p className="mt-4 font-sans leading-relaxed text-[#2E2D55]">
-                Escribile a Marianela para conocer más sobre esta propuesta y
+                Escribime para conocer más sobre esta propuesta y
                 coordinar un encuentro.
               </p>
 

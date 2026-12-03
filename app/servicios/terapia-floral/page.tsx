@@ -33,9 +33,6 @@ export default function TerapiaFloral() {
           
         <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-2">
         <div>
-          <p className="mb-4 font-sans text-sm font-bold uppercase tracking-[0.2em] text-[#2E2D55]">
-            Acompañamiento integral
-          </p>
 
           <h1 className="max-w-4xl font-serif text-3xl leading-tight text-[#2E2D55] sm:text-4xl md:text-5xl lg:text-6xl">
             Terapia floral para humanos y animales
