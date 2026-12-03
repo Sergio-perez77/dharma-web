@@ -32,7 +32,7 @@ Realmente, no podemos pensar en mejor acompañante integral para nuestra familia
   },
   {
     id: 4,
-    image: "",
+    image: "/images/amira.jpeg",
     name: "Amira",
     detail: "",
     text: `Mi nombre es Amira, vivo en la ciudad de La Plata.

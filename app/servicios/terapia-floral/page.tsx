@@ -53,27 +53,14 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
           </a>
         </div>
 
-          <div className="relative mx-auto aspect-square w-full max-w-[240px] sm:max-w-[280px] md:max-w-[320px] lg:max-w-[350px]">
-
-            {Array.from({ length: 8 }, (_, i) => (
-            <div
-            key={i}
-            className="absolute left-1/2 top-1/2 h-[40%] w-[28%] rounded-full bg-[#EBC9DD]"
-            style={{
-              transform: `translate(-50%, -50%) rotate(${i * 45}deg) translateY(-100%)`,
-            }}
-          />
-        ))}
-
-          <div className="absolute left-1/2 top-1/2 z-10 h-[80%] w-[80%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-4 border-[#EBC9DD]">
+          <div className="mx-auto h-44 w-44 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 md:h-60 md:w-60 lg:h-64 lg:w-64 lg:border-[12px]">
             <Image
-              src="/images/terapia-floral.jpg"
+              src="/images/nueva-tfloral.jpeg"
               alt="Terapia floral"
-              fill
-              className="object-cover object-[50%_25%]"
+              width={900}
+              height={1100}
+              className="h-full w-full object-cover object-[50%_25%]"
             />
-          </div>
-
           </div>
 
         </div>
@@ -165,9 +152,9 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
       </section>
 
       <footer className="flex flex-col items-center justify-center gap-2 bg-[#4B4A7E] px-5 py-2 text-center md:flex-row md:gap-6">
-        <p className="font-serif text-lg font-semibold tracking-widest text-[#FFFAF5]">
-          DHARMA TERAPIAS HOLISTICAS
-        </p>
+        <p className="mt-3 font-sans text-[10px] leading-relaxed !text-[#EBC9DD] sm:mt-4 sm:text-xs">
+                © 2026 DHARMA TERAPIAS HOLISTICAS. Todos los derechos reservados.
+              </p>
         
         <Link
           href="/"

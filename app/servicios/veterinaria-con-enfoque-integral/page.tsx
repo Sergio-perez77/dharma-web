@@ -54,31 +54,14 @@ export default function VeterinariaIntegral() {
           </a>
         </div>
 
-          <div className="relative mx-auto aspect-square w-full max-w-[240px] sm:max-w-[280px] md:max-w-[320px] lg:max-w-[350px]">
-            <div
-              className="absolute inset-0 scale-[1.04] bg-[#EBC9DD]"
-              style={{
-                maskImage: "url('/images/marco-huella.svg')",
-                maskSize: "100% 100%",
-                maskRepeat: "no-repeat",
-              }}
+          <div className="mx-auto h-44 w-44 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 md:h-60 md:w-60 lg:h-64 lg:w-64 lg:border-[12px]">
+            <Image
+              src="/images/veterinaria-integral.jpeg"
+              alt="Veterinaria con enfoque integral"
+              width={900}
+              height={1100}
+              className="h-full w-full object-cover"
             />
-
-            <div
-              className="absolute inset-0"
-              style={{
-                maskImage: "url('/images/marco-huella.svg')",
-                maskSize: "100% 100%",
-                maskRepeat: "no-repeat",
-              }}
-            >
-              <Image
-                src="/images/veterinaria-integral.jpeg"
-                alt="Veterinaria con enfoque integral"
-                fill
-                className="object-cover"
-              />
-            </div>
           </div>
 
         </div>
@@ -148,9 +131,9 @@ export default function VeterinariaIntegral() {
       </section>
 
       <footer className="flex flex-col items-center justify-center gap-2 bg-[#4B4A7E] px-5 py-2 text-center md:flex-row md:gap-6">
-        <p className="font-serif text-lg font-semibold tracking-widest text-[#FFFAF5]">
-          DHARMA TERAPIAS HOLISTICAS
-        </p>
+        <p className="mt-3 font-sans text-[10px] leading-relaxed !text-[#EBC9DD] sm:mt-4 sm:text-xs">
+                © 2026 DHARMA TERAPIAS HOLISTICAS. Todos los derechos reservados.
+              </p>
         
         <Link
           href="/"
