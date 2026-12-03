@@ -53,7 +53,7 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
           </a>
         </div>
 
-          <div className="mx-auto h-44 w-44 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 md:h-60 md:w-60 lg:h-64 lg:w-64 lg:border-[12px]">
+          <div className="mx-auto h-52 w-52 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-64 sm:w-64 md:h-72 md:w-72 lg:h-80 lg:w-80 lg:border-[12px]">
             <Image
               src="/images/nueva-tfloral.jpeg"
               alt="Terapia floral"
@@ -100,11 +100,11 @@ Las flores de Bach son 100 % naturales y no poseen principios activos, lo que la
 
             <div className="flex flex-col items-center gap-8 py-6 md:flex-row">
               <Image
-                src="/images/oraculo.png"
-                alt="Oráculo"
+                src="/images/carta.jpeg"
+                alt="Carta de oráculo"
                 width={300}
                 height={300}
-                className="h-auto w-full max-w-[280px] object-contain"
+                className="h-44 w-44 shrink-0 rounded-full border-8 border-[#EBC9DD] object-cover shadow-lg sm:h-52 sm:w-52 lg:h-64 lg:w-64"
               />
 
               <p className="flex-1">

@@ -52,7 +52,7 @@ export default function SanacionConSimbolos() {
           </a>
         </div>
 
-          <div className="mx-auto h-44 w-44 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-56 sm:w-56 md:h-60 md:w-60 lg:h-64 lg:w-64 lg:border-[12px]">
+          <div className="mx-auto h-52 w-52 shrink-0 overflow-hidden rounded-full border-8 border-[#EBC9DD] shadow-lg sm:h-64 sm:w-64 md:h-72 md:w-72 lg:h-80 lg:w-80 lg:border-[12px]">
             <Image
               src="/images/servicio-simbolo.jpeg"
               alt="Sanación con símbolos"

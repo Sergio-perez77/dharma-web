@@ -237,7 +237,15 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mx-auto mt-8 max-w-3xl space-y-4 text-center font-sans text-base leading-relaxed text-[#4B4A7E] sm:mt-10 sm:text-lg md:text-xl lg:mt-12 lg:text-2xl">
+          <div className="relative mx-auto mt-8 max-w-3xl space-y-4 text-center font-sans text-base leading-relaxed text-[#4B4A7E] sm:mt-10 sm:text-lg md:text-xl lg:mt-12 lg:text-2xl">
+
+              <Image
+                src="/images/rama-decorativa.png"
+                alt=""
+                width={300}
+                height={225}
+                className="pointer-events-none absolute -right-48 -bottom-12 hidden w-48 rotate-[-15deg] object-contain brightness-0 invert opacity-80 xl:block"
+              />
             <p>
               Te acompaño desde
               <strong> el respeto, la conciencia y la escucha.</strong>
@@ -283,6 +291,7 @@ export default function Home() {
                     Escribime por WhatsApp
                   </span>
                 </a>
+                
               </div>
 
               <div className="rounded-3xl border border-white/60 bg-[#FFFAF5] p-5 sm:p-7 lg:p-9">
@@ -325,6 +334,7 @@ export default function Home() {
                   
                 </div>
               </div>
+              
             </div>
           </section>
 
