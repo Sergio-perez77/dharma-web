@@ -180,7 +180,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>article]:w-[85%] [&>article]:shrink-0 [&>article]:snap-start [&>article]:min-h-[280px] sm:[&>article]:w-[calc((100%-1.25rem)/2)]lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:[&>article]:w-auto lg:[&>article]:min-h-[320px]">
+            <div className="flex w-full min-w-0 max-w-full snap-x snap-mandatory items-stretch gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>article]:w-[85%] [&>article]:shrink-0 [&>article]:snap-start [&>article]:min-h-[280px] sm:[&>article]:w-[calc((100%-1.25rem)/2)] lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:[&>article]:w-auto lg:[&>article]:min-h-[320px]">
               <article className="flex flex-col rounded-3xl border border-[#EBC9DD] bg-[#FFFAF5] p-6 sm:p-8">
                 <h3 className="mb-5 font-serif text-2xl text-[#4B4A7E]">
                   Veterinaria con enfoque integral
@@ -232,6 +232,9 @@ export default function Home() {
                 </Link>
               </article>
             </div>
+            <p className="mt-3 text-center font-sans text-sm italic text-[#2E2D55] lg:hidden">
+              ← Deslizá para conocer más servicios →
+            </p>
           </div>
 
           <div className="mx-auto mt-8 max-w-3xl space-y-4 text-center font-sans text-base leading-relaxed text-[#4B4A7E] sm:mt-10 sm:text-lg md:text-xl lg:mt-12 lg:text-2xl">
