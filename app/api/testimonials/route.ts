@@ -92,11 +92,13 @@ if (image instanceof File && image.size > 0) {
     });
 
   if (uploadError) {
-    return NextResponse.json(
-      { error: "No se pudo subir la fotografía." },
-      { status: 500 }
-    );
-  }
+  console.error("Error de Supabase Storage:", uploadError);
+
+  return NextResponse.json(
+    { error: "No se pudo subir la fotografía." },
+    { status: 500 }
+  );
+}
 
   const { data } = supabase.storage
     .from("testimonial-images")
