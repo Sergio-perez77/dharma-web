@@ -35,7 +35,7 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-5 font-sans text-sm font-semibold text-[#4B4A7E] lg:flex">
+        <nav className="hidden items-center gap-5 font-sans text-lg font-semibold text-[#4B4A7E] lg:flex">
           {links.map((link) => (
             <a key={link.href} href={link.href}>
               {link.label}
