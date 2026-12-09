@@ -1,0 +1,17 @@
+name: Supabase Keep Alive
+
+on:
+  schedule:
+    - cron: '0 12 */3 * *'
+  workflow_dispatch:
+
+jobs:
+  keep-alive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar Supabase
+        run: |
+          curl --fail --silent --show-error \
+            --max-time 30 \
+            https://dharma-web-pink.vercel.app/api/testimonials \
+            -o /dev/null
