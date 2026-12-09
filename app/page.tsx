@@ -20,8 +20,8 @@ export default function Home() {
               </h1>
 
               <p className="mx-auto mb-6 max-w-2xl font-sans text-sm leading-relaxed text-[#2E2D55] sm:text-base md:text-lg lg:mx-0">
-                Flores de Bach · Sanación con símbolos · Veterinaria con enfoque
-                integral. Para humanos y animales.
+                Flores de Bach · Sanación con símbolos · Para humanos y animales · Veterinaria con enfoque
+                integral. 
               </p>
 
               <a
@@ -91,8 +91,8 @@ export default function Home() {
                   </p>
 
                   <p>
-                    Así nació <strong>Dharma</strong>, un espacio de<strong>acompañamiento holístico e
-                    integral para animales y personas.</strong>  Trabajo con <strong>flores de Bach
+                    Así nació <strong>Dharma</strong>, un espacio de <strong>acompañamiento holístico e
+                    integral.</strong>  Trabajo con <strong>flores de Bach
                     y sanación con símbolos,</strong> con una mirada que integra lo físico,
                     lo emocional y lo espiritual, sostenida en mi formación
                     veterinaria.
@@ -121,7 +121,7 @@ export default function Home() {
                   alt="Marianela Vernetti"
                   width={900}
                   height={1100}
-                  className="h-auto w-full rounded-3xl object-cover shadow-lg"
+                  className="h-auto w-full rounded-none border-8 border-[#EBC9DD] object-contain shadow-lg lg:border-[12px]"
                 />
 
                 <p className="mt-4 font-serif text-lg font-semibold text-[#4B4A7E]">
@@ -151,11 +151,11 @@ export default function Home() {
                       </p>
 
                       <p>
-                        Acompaño tanto al animal como a la persona, entendiendo que ambos formamos parte de una misma conexión. <strong>Somos espejo:</strong> en nuestro vinculo, ambos nos reflejamos y vivimos aprendizajes mutuos.
+                        Acompaño tanto al animal como a la persona, entendiendo que ambos formamos parte de una misma conexión. <strong>Somos espejo:</strong> ambos nos reflejamos y vivimos aprendizajes mutuos.
                       </p>
 
                       <p>
-                        Integro mi formación veterinaria con una <strong>mirada holística</strong>, sumando herramientas terapéuticas que trabajan sobre lo <strong>mocional</strong>e y lo <strong>energético</strong>, acompañando de manera respetuosa los tiempos de cada uno.
+                        Integro mi formación veterinaria con una <strong>mirada holística</strong>, sumando herramientas terapéuticas que trabajan sobre lo <strong>emocional</strong> y lo <strong>energético</strong>, acompañando de manera respetuosa los tiempos de cada uno.
                       </p>
                     </div>
 

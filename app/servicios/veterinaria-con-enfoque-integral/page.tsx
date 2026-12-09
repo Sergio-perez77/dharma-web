@@ -85,9 +85,41 @@ export default function VeterinariaIntegral() {
               La propuesta combina <strong> la medicina veterinaria con terapias alternativas (flores de Bach, fitoterapia, organoterapia)</strong>, contemplando no solo lo físico, sino también <strong>los emocionales de cada animal.</strong>
             </p>
 
-            <p>
-              En la consulta evaluamos las necesidades de cada paciente: cómo necesita ser tratado y acompañado. A partir de eso, <strong>seleccionamos las terapias más adecuadas cada proceso.</strong>
-            </p>
+            <div className="rounded-3xl bg-[#EBC9DD]/40 p-6 lg:p-8">
+
+              <div className="mb-6 hidden items-center justify-center gap-12 xl:flex">
+
+                <Image
+                  src="/images/icono-flor.svg"
+                  alt=""
+                  width={64}
+                  height={64}
+                  className="h-16 w-16 object-contain"
+                />
+
+                <Image
+                  src="/images/icono-gotero.svg"
+                  alt=""
+                  width={64}
+                  height={64}
+                  className="h-16 w-16 object-contain"
+                />
+
+                <Image
+                  src="/images/icono-gotas.svg"
+                  alt=""
+                  width={64}
+                  height={64}
+                  className="h-16 w-16 object-contain"
+                />
+
+              </div>
+
+              <p className="text-center">
+                En la consulta evaluamos las necesidades de cada paciente: cómo necesita ser tratado y acompañado. A partir de eso, <strong>seleccionamos las terapias más adecuadas para cada proceso.</strong>
+              </p>
+
+            </div>
           </div>
         </div>
       </section>
