@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dharma-web",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-09",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://qhkwnyqocckwywwrllxp.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_iBW05elAuaiCO-Cxb41JIw_qJo6GzWl",
+    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGaKSrdrKfN9ZtX0"
+  }
+}
